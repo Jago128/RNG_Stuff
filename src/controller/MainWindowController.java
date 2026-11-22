@@ -203,7 +203,7 @@ public class MainWindowController implements Initializable {
 	@FXML
 	private void teamChoiceRandomizer(ActionEvent event) {
 		try {
-			FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/TeamChoiceRandomizerWindow.fxml"));
+			FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/DND1d20Window.fxml"));
 			Parent root = loader.load();
 			Scene scene = new Scene(root);
 			Stage stage = new Stage();
