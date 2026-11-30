@@ -146,8 +146,13 @@ public class MuseRandomizerWindowController implements Initializable {
 				results.append("Roll ").append(i + 1).append(" result: ").append("Asriel. Exact value: ").append(result)
 						.append("\n");
 				break;
-
+				
 			case 12:
+				results.append("Roll ").append(i + 1).append(" result: ").append("Voidra. Exact value: ").append(result)
+						.append("\n");
+				break;
+
+			case 13:
 				if (cbCreatorJago.isSelected()) {
 					results.append("Roll ").append(i + 1).append(" result: ").append("Creator!Jago. Exact value: ")
 					.append(result).append("\n");
@@ -163,7 +168,7 @@ public class MuseRandomizerWindowController implements Initializable {
 				}
 				break;
 
-			case 13:				
+			case 14:				
 				if (cbStarfira.isSelected()) {
 					results.append("Roll ").append(i + 1).append(" result: ").append("Starfira. Exact value: ")
 					.append(result).append("\n");
@@ -176,7 +181,7 @@ public class MuseRandomizerWindowController implements Initializable {
 				}
 				break;
 
-			case 14:
+			case 15:
 				if (cbCoral.isSelected()) {
 					results.append("Roll ").append(i + 1).append(" result: ").append("Coral. Exact value: ").append(result)
 					.append("\n");
@@ -186,7 +191,7 @@ public class MuseRandomizerWindowController implements Initializable {
 				}
 				break;
 
-			case 15:
+			case 16:
 				results.append("Roll ").append(i + 1).append(" result: ").append("Julie. Exact value: ").append(result)
 						.append("\n");
 				break;
