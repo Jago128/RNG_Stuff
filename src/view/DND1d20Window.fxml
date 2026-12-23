@@ -36,7 +36,7 @@
             </TextArea>
          </content>
       </ScrollPane>
-      <CheckBox fx:id="cbClash" layoutX="88.0" layoutY="185.0" mnemonicParsing="false" prefHeight="30.0" prefWidth="143.0" text="Clash Rolls">
+      <CheckBox fx:id="cbClash" layoutX="89.0" layoutY="185.0" mnemonicParsing="false" prefHeight="30.0" prefWidth="143.0" text="Clash Rolls">
          <font>
             <Font name="Determination Mono Web Regular" size="16.0" />
          </font>
