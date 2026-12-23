@@ -44,7 +44,7 @@ public class DND1d20WindowController implements Initializable {
 		int result, count = spinnerCount.getValue();
 		StringBuilder results = new StringBuilder("");
 
-		if (!clash) {
+		if (clash) {
 			int min = spinnerMin.getValue(), max = spinnerMax.getValue();
 			for (int i = 0; i < count; i++) {
 				result = r.nextInt((max - min) + 1) + min;
