@@ -40,7 +40,7 @@ public class MainWindowController implements Initializable {
 	private Button btnSoakInfliction;
 
 	@FXML
-	private Button btnTeamChoiceRandomizer;
+	private Button btnD20Dice;
 
 	@FXML
 	private Button btnMuseRandomizer;
@@ -201,13 +201,13 @@ public class MainWindowController implements Initializable {
 	}
 
 	@FXML
-	private void teamChoiceRandomizer(ActionEvent event) {
+	private void d20DiceWindow(ActionEvent event) {
 		try {
 			FXMLLoader loader = new FXMLLoader(getClass().getResource("/view/DND1d20Window.fxml"));
 			Parent root = loader.load();
 			Scene scene = new Scene(root);
 			Stage stage = new Stage();
-			stage.setTitle("Team Choice Randomizer Window");
+			stage.setTitle("d20 Dice Window");
 			stage.setScene(scene);
 			stage.initModality(Modality.WINDOW_MODAL);
 			stage.initOwner(btnOther.getScene().getWindow());

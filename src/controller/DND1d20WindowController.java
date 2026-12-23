@@ -13,30 +13,61 @@ public class DND1d20WindowController implements Initializable {
 	private Spinner<Integer> spinnerCount;
 
 	@FXML
+	private CheckBox cbClash;
+
+	@FXML
+	private Spinner<Integer> spinnerMin;
+
+	@FXML
+	private Spinner<Integer> spinnerMax;
+
+	@FXML
 	private Button btnRoll;
 
 	@FXML
 	private TextArea textAreaResults;
+
+	private boolean clash = false;
+
+	@FXML
+	private void isClashing(ActionEvent event) {
+		if (cbClash.isSelected()) {
+			clash = true;
+		} else {
+			clash = false;
+		}
+	}
 
 	@FXML
 	private void roll(ActionEvent event) {
 		Random r = new Random();
 		int result, count = spinnerCount.getValue();
 		StringBuilder results = new StringBuilder("");
-		for (int i = 0; i < count; i++) {
-			result = r.nextInt(20) + 1;
 
-			if (result == 1) {
-				results.append("Roll ").append(i + 1).append(" result: ").append("Total failure...").append("\n").append("Exact value: ")
-						.append(result).append("\n");
-			} else if (result == 20) {
-				results.append("Roll ").append(i + 1).append(" result: ").append("Total success!").append("\n").append("Exact value: ")
-						.append(result).append("\n");
-			} else {
+		if (!clash) {
+			int min = spinnerMin.getValue(), max = spinnerMax.getValue();
+			for (int i = 0; i < count; i++) {
+				result = r.nextInt((max - min) + 1) + min;
+				
 				results.append("Roll ").append(i + 1).append(" result: ").append(result).append("\n");
+				textAreaResults.setText(results.toString());
 			}
+		} else {
+			for (int i = 0; i < count; i++) {
+				result = r.nextInt(20) + 1;
 
-			textAreaResults.setText(results.toString());
+				if (result == 1) {
+					results.append("Roll ").append(i + 1).append(" result: ").append("Total failure...").append("\n")
+							.append("Exact value: ").append(result).append("\n");
+				} else if (result == 20) {
+					results.append("Roll ").append(i + 1).append(" result: ").append("Total success!").append("\n")
+							.append("Exact value: ").append(result).append("\n");
+				} else {
+					results.append("Roll ").append(i + 1).append(" result: ").append(result).append("\n");
+				}
+
+				textAreaResults.setText(results.toString());
+			}
 		}
 	}
 
