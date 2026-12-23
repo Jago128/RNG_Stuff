@@ -27,32 +27,13 @@ public class DND1d20WindowController implements Initializable {
 	@FXML
 	private TextArea textAreaResults;
 
-	private boolean clash = false;
-
-	@FXML
-	private void isClashing(ActionEvent event) {
-		if (cbClash.isSelected()) {
-			clash = true;
-		} else {
-			clash = false;
-		}
-	}
-
 	@FXML
 	private void roll(ActionEvent event) {
 		Random r = new Random();
 		int result, count = spinnerCount.getValue();
 		StringBuilder results = new StringBuilder("");
 
-		if (clash) {
-			int min = spinnerMin.getValue(), max = spinnerMax.getValue();
-			for (int i = 0; i < count; i++) {
-				result = r.nextInt((max - min) + 1) + min;
-				
-				results.append("Roll ").append(i + 1).append(" result: ").append(result).append("\n");
-				textAreaResults.setText(results.toString());
-			}
-		} else {
+		if (!cbClash.isSelected()) {
 			for (int i = 0; i < count; i++) {
 				result = r.nextInt(20) + 1;
 
@@ -68,6 +49,14 @@ public class DND1d20WindowController implements Initializable {
 
 				textAreaResults.setText(results.toString());
 			}
+		} else {
+			int min = spinnerMin.getValue(), max = spinnerMax.getValue();
+			for (int i = 0; i < count; i++) {
+				result = r.nextInt((max - min) + 1) + min;
+				
+				results.append("Roll ").append(i + 1).append(" result: ").append(result).append("\n");
+				textAreaResults.setText(results.toString());
+			}
 		}
 	}
 
@@ -76,5 +65,7 @@ public class DND1d20WindowController implements Initializable {
 		SpinnerValueFactory<Integer> countValueFactory = new SpinnerValueFactory.IntegerSpinnerValueFactory(1, 100, 1,
 				1);
 		spinnerCount.setValueFactory(countValueFactory);
+		spinnerMin.setValueFactory(countValueFactory);
+		spinnerMax.setValueFactory(countValueFactory);
 	}
 }

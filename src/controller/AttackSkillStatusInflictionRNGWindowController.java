@@ -38,7 +38,7 @@ public class AttackSkillStatusInflictionRNGWindowController implements Initializ
 	private boolean stAirForAttack = false;
 
 	@FXML
-	private void stagnantAir(ActionEvent event) {
+	private void stagnantAirStatus(ActionEvent event) {
 		if (cbStagnantAir.isSelected()) {
 			stagnantAir = 1; // +10% chance
 			stAirForAttack = true;

@@ -36,7 +36,7 @@ public class MuseRandomizerWindowController implements Initializable {
 	private int creatorJago = 0, starfira = 0, coral = 0, julie = 0;
 
 	@FXML
-	private void optionalStatus(ActionEvent event) {
+	private void usingOptionals(ActionEvent event) {
 		if (cbOptional.isSelected()) {
 			cbCreatorJago.setDisable(false);
 			cbStarfira.setDisable(false);
@@ -58,7 +58,7 @@ public class MuseRandomizerWindowController implements Initializable {
 	}
 
 	@FXML
-	private void optionals(ActionEvent event) {
+	private void setupOptionals(ActionEvent event) {
 		if (cbCreatorJago.isSelected()) {
 			creatorJago = 1;
 		} else {
