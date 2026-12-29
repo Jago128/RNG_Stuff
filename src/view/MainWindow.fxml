@@ -57,7 +57,7 @@
             <Font name="Determination Mono Web Regular" size="16.0" />
          </font>
       </Button>
-      <Button fx:id="btnTeamChoiceRandomizer" alignment="CENTER" layoutX="251.0" layoutY="218.0" mnemonicParsing="false" onAction="#teamChoiceRandomizer" prefHeight="50.0" prefWidth="206.0" text="DND 1d20 Dice">
+      <Button fx:id="btnTeamChoiceRandomizer" alignment="CENTER" layoutX="251.0" layoutY="218.0" mnemonicParsing="false" onAction="#d20DiceWindow" prefHeight="50.0" prefWidth="206.0" text="DND 1d20 Dice">
          <font>
             <Font name="Determination Mono Web Regular" size="16.0" />
          </font>
