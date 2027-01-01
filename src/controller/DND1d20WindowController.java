@@ -53,7 +53,7 @@ public class DND1d20WindowController implements Initializable {
 			int min = spinnerMin.getValue(), max = spinnerMax.getValue();
 			for (int i = 0; i < count; i++) {
 				result = r.nextInt((max - min) + 1) + min;
-				
+
 				results.append("Roll ").append(i + 1).append(" result: ").append(result).append("\n");
 				textAreaResults.setText(results.toString());
 			}
@@ -65,7 +65,9 @@ public class DND1d20WindowController implements Initializable {
 		SpinnerValueFactory<Integer> countValueFactory = new SpinnerValueFactory.IntegerSpinnerValueFactory(1, 100, 1,
 				1);
 		spinnerCount.setValueFactory(countValueFactory);
-		spinnerMin.setValueFactory(countValueFactory);
-		spinnerMax.setValueFactory(countValueFactory);
+		SpinnerValueFactory<Integer> minValueFactory = new SpinnerValueFactory.IntegerSpinnerValueFactory(1, 100, 1, 1);
+		spinnerMin.setValueFactory(minValueFactory);
+		SpinnerValueFactory<Integer> maxValueFactory = new SpinnerValueFactory.IntegerSpinnerValueFactory(1, 100, 1, 1);
+		spinnerMax.setValueFactory(maxValueFactory);
 	}
 }
