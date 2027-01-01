@@ -36,13 +36,13 @@
             </TextArea>
          </content>
       </ScrollPane>
-      <CheckBox fx:id="cbClash" layoutX="89.0" layoutY="185.0" mnemonicParsing="false" prefHeight="30.0" prefWidth="143.0" text="Clash Rolls">
+      <CheckBox fx:id="cbClash" layoutX="89.0" layoutY="185.0" mnemonicParsing="false" onAction="#isClashing" prefHeight="30.0" prefWidth="143.0" text="Clash Rolls">
          <font>
             <Font name="Determination Mono Web Regular" size="16.0" />
          </font>
       </CheckBox>
-      <Spinner fx:id="spinnerMin" editable="true" layoutX="34.0" layoutY="253.0" prefHeight="58.0" prefWidth="104.0" />
-      <Spinner fx:id="spinnerMax" editable="true" layoutX="167.0" layoutY="254.0" prefHeight="58.0" prefWidth="104.0" />
+      <Spinner fx:id="spinnerMin" disable="true" editable="true" layoutX="34.0" layoutY="253.0" prefHeight="58.0" prefWidth="104.0" />
+      <Spinner fx:id="spinnerMax" disable="true" editable="true" layoutX="167.0" layoutY="254.0" prefHeight="58.0" prefWidth="104.0" />
       <Label alignment="CENTER" layoutX="25.0" layoutY="219.0" prefHeight="26.0" prefWidth="122.0" text="Min:">
          <font>
             <Font name="Determination Mono Web Regular" size="16.0" />

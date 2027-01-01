@@ -26,6 +26,17 @@ public class DND1d20WindowController implements Initializable {
 
 	@FXML
 	private TextArea textAreaResults;
+	
+	@FXML
+	private void isClashing(ActionEvent event) {
+		if (cbClash.isSelected()) {
+			spinnerMin.setDisable(false);
+			spinnerMax.setDisable(false);
+		} else {
+			spinnerMin.setDisable(true);
+			spinnerMax.setDisable(true);
+		}
+	}
 
 	@FXML
 	private void roll(ActionEvent event) {
